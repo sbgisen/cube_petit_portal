@@ -53,6 +53,11 @@ const LINKS: LinkItem[] = [
     url: "https://github.com/sbgisen/cube_petit_cad",
   },
   {
+    category: "GitHub", icon: "📄", title: "cube_petit_diy",
+    desc: { ja: "部品リスト・組み立て手順・配線ガイド", en: "Parts list, assembly guide & wiring" },
+    url: "https://sbgisen.github.io/cube_petit_diy/",
+  },
+  {
     category: "YouTube", icon: "▶", title: "Demo playlist",
     desc: { ja: "ROS-SIer SoftBank によるデモ・紹介動画", en: "Demo & introduction videos by ROS-SIer SoftBank" },
     url: "https://www.youtube.com/watch?v=0tyVF5ujO_o&list=PL509ZQjTHPYecUfyNaroISz6ZV1QCh2k4",
